@@ -1,3 +1,7 @@
 streamlit
-agno
+agno[groq,sqlite]
 python-dotenv
+youtube-transcript-api
+ddgs
+yfinance
+rich
